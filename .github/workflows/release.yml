@@ -244,7 +244,7 @@ jobs:
           printf '%s\n' "$SUMS" > "$RUNNER_TEMP/expected.sha256"
           vr/.github/release/verify.sh --expect "$RUNNER_TEMP/expected.sha256" \
             --source-digest "$GITHUB_SHA" "$DIR" "$GITHUB_REF"
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: vr/.github/release/go-version
           cache: false
