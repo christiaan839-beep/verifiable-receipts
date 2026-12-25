@@ -95,7 +95,7 @@
     "registry": "https://registry.npmjs.org/"
   },
   "dependencies": {
-    "@noble/post-quantum": "^0.7.1"
+    "@noble/post-quantum": "^0.8.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
